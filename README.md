@@ -4,6 +4,8 @@ StorySpring is an interactive web application for creating English short stories
 
 The application uses HTML, CSS, vanilla JavaScript and a Node.js server. DeepSeek generates optional follow-up questions, contextual suggestions, stories and on-demand passage annotations. Core question banks and character names are preconfigured, so browsing them does not require an AI request.
 
+The website link: https://storyspring-yahi.onrender.com/
+
 ## 1. Getting started
 
 ### Requirements
